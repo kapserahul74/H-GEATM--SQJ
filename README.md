@@ -1,4 +1,4 @@
-# H-GEATM: Genetic Ensemble Learning with Post-Hoc Youden's *J* Threshold Calibration for Imbalanced Software Defect Prediction
+# Hybrid Genetic-Ensemble Adaptive Threshold Optimization for Software Defect Prediction in Python Codebases 
 
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 [![Python 3.10+](https://shields.io)](https://python.org)
@@ -6,7 +6,7 @@
 
 Official replication package, Python Abstract Syntax Tree (AST) extraction scripts, commit-mining pipeline, and empirical result artifacts accompanying the manuscript:
 
-> **Rahul Kapse** and **Dr. Bharati Harsoor**, *"H-GEATM: Genetic Ensemble Learning with Post-Hoc Youden's J Threshold Calibration for Imbalanced Software Defect Prediction"*, submitted to ***Software Quality Journal (SQJ)*** (2026).
+> **Rahul Kapse** and **Dr. Bharati Harsoor**, *"Hybrid Genetic-Ensemble Adaptive Threshold Optimization for Software Defect Prediction in Python Codebases "*, submitted to ***Software Quality Journal (SQJ)*** (2026).
 
 ---
 
