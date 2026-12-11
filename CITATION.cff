@@ -1,0 +1,29 @@
+bibtex
+@software{Kapse2026HGEATM_Code,
+  author       = {Kapse, Rahul and Harsoor, Bharati},
+  title        = {{H-GEATM--SQJ: v1.0.0: H-GEATM Package (SQJ) }},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {https://doi.org/10.5281/zenodo.25082278},
+  url          = {https://doi.org}
+}
+
+Plain-Text Citation (For Users Writing in Word / Google Docs)
+Kapse, R., & Harsoor, B. (2026).  H-GEATM--SQJ: v1.0.0: H-GEATM Package (SQJ) (Version v1.0.0) [Computer software]. Zenodo. doi.org
+
+cff-version: 1.2.0
+message: "If you use this replication package or dataset in your research, please cite it using the metadata below."
+title: "H-GEATM--SQJ: v1.0.0: H-GEATM Package (SQJ"
+version: 1.0.0
+date-released: 2026-12-11
+doi: 10.5281/zenodo.XXXXXXX
+url: "https://github.com<your-username>/H-GEATM-SQJ-Replication"
+authors:
+  - family-names: Kapse
+    given-names: Rahul
+    affiliation: "PDA College of Engineering, Kalaburagi / Pillai HOC College of Engineering and Technology, Rasayani"
+  - family-names: Harsoor
+    given-names: Bharati
+    affiliation: "PDA College of Engineering, Kalaburagi"
